@@ -1,0 +1,11 @@
+{
+  "published_at": "2026-12-16T14:10:00Z",
+  "rule_id": "54214c47-be7c-4f6b-8ef2-78832f9f8f42",
+  "source": "9.5.10",
+  "stack": {
+    "max": null,
+    "min": "9.3.0"
+  },
+  "status": "active",
+  "version": 103
+}
